@@ -3,6 +3,7 @@
 Repositorio desarrollado como parte del proyecto de investigación del curso **Datos Masivos**.
 
 **Estudiantes:**
+
 Dayane Abarca
 
 Reychell Segura
