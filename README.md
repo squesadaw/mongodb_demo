@@ -4,7 +4,9 @@ Repositorio desarrollado como parte del proyecto de investigación del curso **D
 
 **Estudiantes:**
 Dayane Abarca
+
 Reychell Segura
+
 Stacy Quesada
 
 ## Descripción
@@ -16,7 +18,9 @@ Este repositorio contiene las consultas utilizadas para demostrar las principale
 Consumer Reviews of Amazon Products (Datafiniti)
 
 Link al dataset: https://www.kaggle.com/datasets/datafiniti/consumer-reviews-of-amazon-products
+
 Base de datos: amazon_reviews
+
 Colección: products
 
 
