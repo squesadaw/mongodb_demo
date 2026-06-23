@@ -1,0 +1,10 @@
+db.products.find(
+{
+    brand:"Amazon"
+},
+{
+    _id:0,
+    name:1,
+    primaryCategories:1
+}
+).limit(5)
